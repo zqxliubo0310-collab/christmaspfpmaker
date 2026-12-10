@@ -1,0 +1,11 @@
+# local artefacts — not part of the site
+shots/
+.chrome/
+.chrome-*/
+_build/.render-tmp/
+_build/.chrome-*/
+_build/.chrome-render/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

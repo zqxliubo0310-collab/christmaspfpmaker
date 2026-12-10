@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -30 480 360" width="480" height="360"><symbol id="hat-santa" viewBox="0 0 400 300">
+    <path d="M58 240 C 88 128 176 44 296 58 C 344 63 364 106 356 150 C 336 122 306 110 284 118 C 302 156 320 198 330 240 Z" fill="#C0272D"/>
+    <path d="M58 240 C 86 148 154 84 232 64 C 176 108 140 166 124 240 Z" fill="#8F0B20" opacity=".55"/>
+    <rect x="30" y="216" width="330" height="70" rx="35" fill="#FFFDF8"/>
+    <path d="M44 244 q 30 -12 60 0 t 60 0 t 60 0 t 60 0 t 60 0" fill="none" stroke="#E7E1D6" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="358" cy="152" r="38" fill="#FFFDF8"/>
+    <circle cx="348" cy="142" r="13" fill="#FFFFFF"/>
+    <path d="M334 176 a 38 38 0 0 0 56 -8" fill="none" stroke="#E7E1D6" stroke-width="6" stroke-linecap="round"/>
+  </symbol><use href="#hat-santa" width="400" height="300"/></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -30 480 360" width="480" height="360"><symbol id="antlers" viewBox="0 0 400 300">
+    <g fill="none" stroke="#7A4A22" stroke-width="22" stroke-linecap="round">
+      <path d="M132 196 C 120 150 104 108 76 54"/><path d="M108 122 C 88 112 64 110 40 92"/>
+      <path d="M92 86 C 100 62 112 46 126 22"/><path d="M84 72 C 70 60 56 52 40 52"/>
+      <path d="M268 196 C 280 150 296 108 324 54"/><path d="M292 122 C 312 112 336 110 360 92"/>
+      <path d="M308 86 C 300 62 288 46 274 22"/><path d="M316 72 C 330 60 344 52 360 52"/>
+    </g>
+    <path d="M112 206 Q 200 168 288 206" fill="none" stroke="#4E2C12" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="132" cy="196" r="16" fill="#4E2C12"/><circle cx="268" cy="196" r="16" fill="#4E2C12"/>
+  </symbol><use href="#antlers" width="400" height="300"/></svg>

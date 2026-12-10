@@ -1,0 +1,44 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>og card</title>
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#FBF6EC;color:#16241C;
+    font-family:Inter,-apple-system,'Segoe UI',sans-serif}
+  .card{position:relative;width:1200px;height:630px;padding:52px 56px;display:grid;grid-template-columns:1fr 470px;gap:40px}
+  .card:after{content:"";position:absolute;inset:20px;border:1px solid #E3D9C6;pointer-events:none}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:26px;letter-spacing:-.02em}
+  .brand span{font-weight:400;font-style:italic}
+  .brand i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#C0272D;margin-left:3px}
+  .k{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#C0272D;font-weight:600;margin:26px 0 14px}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:56px;line-height:1;letter-spacing:-.035em;margin:0}
+  h1 em{font-style:italic;color:#14503C}
+  p{font-size:19px;line-height:1.45;color:#39473E;margin:18px 0 0;max-width:30ch}
+  .badges{display:flex;gap:8px;margin-top:24px}
+  .badges span{border:1px solid #CFC3AC;border-radius:999px;padding:7px 12px;font-size:12.5px;color:#39473E;background:#FFFDF8}
+  .shots{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:center;height:100%}
+  .shots img{width:100%;display:block;border-radius:16px;border:1.5px solid #CFC3AC;background:#fff}
+  .shots img:nth-child(1){transform:rotate(-3deg)}
+  .shots img:nth-child(2){transform:rotate(2deg)}
+  .shots img:nth-child(3){transform:rotate(2deg)}
+  .shots img:nth-child(4){transform:rotate(-2deg)}
+  .tag{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);background:#16241C;color:#FFFDF8;
+    font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:999px;white-space:nowrap}
+</style></head>
+<body>
+<div class="card">
+  <div>
+    <div class="brand">christmas<span>pfp</span><i></i></div>
+    <div class="k">Free Christmas PFP maker</div>
+    <h1>Your photo.<br>A Santa hat.<br><em>Thirty seconds.</em></h1>
+    <p>Drop in a picture, drag the hat on, download a 1024px profile picture.</p>
+    <div class="badges"><span>No upload</span><span>No sign-up</span><span>No watermark</span></div>
+  </div>
+  <div class="shots">
+    <img src="/assets/examples/cute-1.png" alt="">
+    <img src="/assets/examples/cats-1.png" alt="">
+    <img src="/assets/examples/anime-1.png" alt="">
+    <img src="/assets/examples/discord-1.png" alt="">
+    <span class="tag">free &middot; browser only</span>
+  </div>
+</div>
+</body></html>

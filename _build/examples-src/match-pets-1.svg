@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Two cats, photo 1"><defs><symbol id="cat" viewBox="0 0 800 800">
+    <rect width="800" height="800" fill="var(--av-bg,#E7EFE4)"/>
+    <circle cx="400" cy="380" r="252" fill="var(--av-glow,#FFF7E3)" opacity=".85"/>
+    <path d="M150 800 C 178 664 268 606 400 606 C 532 606 622 664 650 800 Z" fill="var(--av-top,#14503C)"/>
+    <path d="M232 300 L 268 118 L 392 236 Z" fill="var(--av-fur,#C98A5E)"/>
+    <path d="M568 300 L 532 118 L 408 236 Z" fill="var(--av-fur,#C98A5E)"/>
+    <path d="M262 268 L 282 176 L 350 244 Z" fill="var(--av-fur2,#B07048)"/>
+    <path d="M538 268 L 518 176 L 450 244 Z" fill="var(--av-fur2,#B07048)"/>
+    <ellipse cx="400" cy="410" rx="202" ry="184" fill="var(--av-fur,#C98A5E)"/>
+    <path d="M300 468 q 100 36 200 0 q -100 60 -200 0" fill="var(--av-fur2,#B07048)" opacity=".45"/>
+    <ellipse cx="330" cy="392" rx="22" ry="26" fill="#241C19"/>
+    <ellipse cx="470" cy="392" rx="22" ry="26" fill="#241C19"/>
+    <circle cx="323" cy="383" r="7" fill="#FFFFFF"/>
+    <circle cx="463" cy="383" r="7" fill="#FFFFFF"/>
+    <path d="M390 444 q 10 -10 20 0 q -10 14 -20 0 Z" fill="#8E4A3C"/>
+    <path d="M400 452 q -22 26 -46 12 M400 452 q 22 26 46 12" fill="none" stroke="#8E4A3C" stroke-width="5" stroke-linecap="round"/>
+    <g stroke="#FFFDF8" stroke-width="4" stroke-linecap="round" opacity=".9">
+      <path d="M196 400 h-84 M198 428 h-80 M202 456 h-76"/>
+      <path d="M604 400 h84 M602 428 h80 M598 456 h76"/>
+    </g>
+    <ellipse cx="286" cy="462" rx="24" ry="13" fill="#D98B78" opacity=".35"/>
+    <ellipse cx="514" cy="462" rx="24" ry="13" fill="#D98B78" opacity=".35"/>
+    <circle cx="400" cy="640" r="12" fill="#D9A441"/>
+  </symbol><symbol id="hat-santa" viewBox="0 0 400 300">
+    <path d="M58 240 C 88 128 176 44 296 58 C 344 63 364 106 356 150 C 336 122 306 110 284 118 C 302 156 320 198 330 240 Z" fill="#C0272D"/>
+    <path d="M58 240 C 86 148 154 84 232 64 C 176 108 140 166 124 240 Z" fill="#8F0B20" opacity=".55"/>
+    <rect x="30" y="216" width="330" height="70" rx="35" fill="#FFFDF8"/>
+    <path d="M44 244 q 30 -12 60 0 t 60 0 t 60 0 t 60 0 t 60 0" fill="none" stroke="#E7E1D6" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="358" cy="152" r="38" fill="#FFFDF8"/>
+    <circle cx="348" cy="142" r="13" fill="#FFFFFF"/>
+    <path d="M334 176 a 38 38 0 0 0 56 -8" fill="none" stroke="#E7E1D6" stroke-width="6" stroke-linecap="round"/>
+  </symbol><symbol id="frame-candy" viewBox="0 0 800 800">
+    <g transform="translate(86 774) rotate(-8)">
+      <rect x="-13" y="-260" width="26" height="260" rx="13" fill="#FFFDF8"/>
+      <g fill="#C0272D"><rect x="-13" y="-250" width="26" height="26"/><rect x="-13" y="-198" width="26" height="26"/><rect x="-13" y="-146" width="26" height="26"/><rect x="-13" y="-94" width="26" height="26"/><rect x="-13" y="-42" width="26" height="26"/></g>
+      <path d="M-13 -260 C -13 -300 30 -306 34 -266 C 36 -244 16 -238 6 -252 C -2 -264 10 -276 18 -268" fill="none" stroke="#FFFDF8" stroke-width="26" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(714 774) rotate(8)">
+      <rect x="-13" y="-260" width="26" height="260" rx="13" fill="#FFFDF8"/>
+      <g fill="#C0272D"><rect x="-13" y="-250" width="26" height="26"/><rect x="-13" y="-198" width="26" height="26"/><rect x="-13" y="-146" width="26" height="26"/><rect x="-13" y="-94" width="26" height="26"/><rect x="-13" y="-42" width="26" height="26"/></g>
+      <path d="M13 -260 C 13 -300 -30 -306 -34 -266 C -36 -244 -16 -238 -6 -252 C 2 -264 -10 -276 -18 -268" fill="none" stroke="#FFFDF8" stroke-width="26" stroke-linecap="round"/>
+    </g>
+  </symbol></defs><g style="--av-bg:#FFF3D6;--av-glow:#FFFFFF;--av-skin:#B46B45;--av-hair:#1B1410;--av-top:#1F4B3A;--av-fur:#3A3430;--av-fur2:#2A2522"><use href="#cat" width="800" height="800"/></g><use href="#frame-candy" width="800" height="800"/><g transform="translate(200 40)"><g transform="rotate(-6 200 150)"><use href="#hat-santa" width="400" height="300"/></g></g></svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Elf hat under Christmas lights"><defs><symbol id="avatar" viewBox="0 0 800 800">
+    <rect width="800" height="800" fill="var(--av-bg,#E7EFE4)"/>
+    <circle cx="400" cy="360" r="250" fill="var(--av-glow,#FFF7E3)" opacity=".85"/>
+    <path d="M140 800 C 165 660 265 600 400 600 C 535 600 635 660 660 800 Z" fill="var(--av-top,#14503C)"/>
+    <path d="M360 520 h80 v120 h-80 Z" fill="var(--av-skin,#E8B892)"/>
+    <path d="M360 600 C 375 620 425 620 440 600 L 440 640 h-80 Z" fill="var(--av-skin2,#D9A47C)"/>
+    <ellipse cx="400" cy="400" rx="118" ry="136" fill="var(--av-skin,#E8B892)"/>
+    <path d="M282 380 C 282 300 320 250 400 250 C 480 250 518 300 518 380 C 518 330 490 300 400 300 C 310 300 282 330 282 380 Z" fill="var(--av-hair,#2C2320)"/>
+    <path d="M282 380 C 282 440 292 480 300 500 C 278 470 268 420 270 380 Z" fill="var(--av-hair,#2C2320)"/>
+    <path d="M518 380 C 518 440 508 480 500 500 C 522 470 532 420 530 380 Z" fill="var(--av-hair,#2C2320)"/>
+    <ellipse cx="356" cy="410" rx="9" ry="11" fill="#241C19"/>
+    <ellipse cx="444" cy="410" rx="9" ry="11" fill="#241C19"/>
+    <path d="M336 386 q 20 -10 40 -4" stroke="#3A2B24" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M424 382 q 20 -6 40 4" stroke="#3A2B24" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M384 448 q 16 14 32 0" stroke="#8E4A3C" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="330" cy="444" rx="16" ry="9" fill="#D98B78" opacity=".35"/>
+    <ellipse cx="470" cy="444" rx="16" ry="9" fill="#D98B78" opacity=".35"/>
+    <circle cx="286" cy="452" r="7" fill="var(--gold)"/>
+    <circle cx="514" cy="452" r="7" fill="var(--gold)"/>
+  </symbol><symbol id="hat-elf" viewBox="0 0 400 300">
+    <path d="M58 252 C 92 156 148 62 236 34 C 272 22 310 38 336 76 C 304 66 278 74 264 96 C 288 148 320 206 334 252 Z" fill="#1F7A3A"/>
+    <path d="M58 252 C 88 164 138 88 204 48 C 168 106 142 178 130 252 Z" fill="#145A2A" opacity=".6"/>
+    <rect x="36" y="230" width="322" height="54" rx="14" fill="#C0272D"/>
+    <g fill="#FFFDF8">
+      <rect x="66" y="230" width="26" height="54"/><rect x="132" y="230" width="26" height="54"/>
+      <rect x="198" y="230" width="26" height="54"/><rect x="264" y="230" width="26" height="54"/>
+    </g>
+    <circle cx="340" cy="80" r="26" fill="var(--gold)"/>
+    <circle cx="332" cy="72" r="8" fill="#F8D77C"/>
+  </symbol><symbol id="frame-lights" viewBox="0 0 800 800">
+    <path d="M40 60 Q 400 120 760 60 M40 740 Q 400 680 760 740" fill="none" stroke="#2E3B2A" stroke-width="6"/>
+    <path d="M60 40 Q 60 400 60 760 M740 40 Q 740 400 740 760" fill="none" stroke="#2E3B2A" stroke-width="6"/>
+    <g>
+      <g transform="translate(120 78)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#FF4D5E"/></g>
+      <g transform="translate(250 92)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#FFD23F"/></g>
+      <g transform="translate(380 98)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#3DDC84"/></g>
+      <g transform="translate(510 92)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#4DA3FF"/></g>
+      <g transform="translate(640 78)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#FF8C42"/></g>
+      <g transform="translate(120 700)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#FFD23F"/></g>
+      <g transform="translate(250 688)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#3DDC84"/></g>
+      <g transform="translate(380 682)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#FF4D5E"/></g>
+      <g transform="translate(510 688)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#FFD23F"/></g>
+      <g transform="translate(640 700)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#4DA3FF"/></g>
+    </g>
+    <g fill="#FFD23F"><circle cx="60" cy="170" r="8"/><circle cx="60" cy="310" r="8" fill="#FF4D5E"/><circle cx="60" cy="450" r="8" fill="#3DDC84"/><circle cx="60" cy="590" r="8" fill="#4DA3FF"/><circle cx="740" cy="170" r="8" fill="#3DDC84"/><circle cx="740" cy="310" r="8" fill="#FF8C42"/><circle cx="740" cy="450" r="8" fill="#FF4D5E"/><circle cx="740" cy="590" r="8" fill="#FFD23F"/></g>
+  </symbol></defs><g style="--av-bg:#E4E7F2;--av-glow:#FFFFFF;--av-skin:#F0C9A8;--av-hair:#1F1A17;--av-top:#2C3A5C;--av-fur:#B9BEC9;--av-fur2:#9AA0AD"><use href="#avatar" width="800" height="800"/></g><use href="#frame-lights" width="800" height="800"/><g transform="translate(200 36)"><g transform="rotate(-6 200 150)"><use href="#hat-elf" width="400" height="300"/></g></g></svg>

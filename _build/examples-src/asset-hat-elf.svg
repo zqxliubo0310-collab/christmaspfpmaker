@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -30 480 360" width="480" height="360"><symbol id="hat-elf" viewBox="0 0 400 300">
+    <path d="M58 252 C 92 156 148 62 236 34 C 272 22 310 38 336 76 C 304 66 278 74 264 96 C 288 148 320 206 334 252 Z" fill="#1F7A3A"/>
+    <path d="M58 252 C 88 164 138 88 204 48 C 168 106 142 178 130 252 Z" fill="#145A2A" opacity=".6"/>
+    <rect x="36" y="230" width="322" height="54" rx="14" fill="#C0272D"/>
+    <g fill="#FFFDF8">
+      <rect x="66" y="230" width="26" height="54"/><rect x="132" y="230" width="26" height="54"/>
+      <rect x="198" y="230" width="26" height="54"/><rect x="264" y="230" width="26" height="54"/>
+    </g>
+    <circle cx="340" cy="80" r="26" fill="var(--gold)"/>
+    <circle cx="332" cy="72" r="8" fill="#F8D77C"/>
+  </symbol><use href="#hat-elf" width="400" height="300"/></svg>

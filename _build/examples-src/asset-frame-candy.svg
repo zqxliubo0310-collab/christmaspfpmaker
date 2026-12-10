@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800"><symbol id="frame-candy" viewBox="0 0 800 800">
+    <g transform="translate(86 774) rotate(-8)">
+      <rect x="-13" y="-260" width="26" height="260" rx="13" fill="#FFFDF8"/>
+      <g fill="#C0272D"><rect x="-13" y="-250" width="26" height="26"/><rect x="-13" y="-198" width="26" height="26"/><rect x="-13" y="-146" width="26" height="26"/><rect x="-13" y="-94" width="26" height="26"/><rect x="-13" y="-42" width="26" height="26"/></g>
+      <path d="M-13 -260 C -13 -300 30 -306 34 -266 C 36 -244 16 -238 6 -252 C -2 -264 10 -276 18 -268" fill="none" stroke="#FFFDF8" stroke-width="26" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(714 774) rotate(8)">
+      <rect x="-13" y="-260" width="26" height="260" rx="13" fill="#FFFDF8"/>
+      <g fill="#C0272D"><rect x="-13" y="-250" width="26" height="26"/><rect x="-13" y="-198" width="26" height="26"/><rect x="-13" y="-146" width="26" height="26"/><rect x="-13" y="-94" width="26" height="26"/><rect x="-13" y="-42" width="26" height="26"/></g>
+      <path d="M13 -260 C 13 -300 -30 -306 -34 -266 C -36 -244 -16 -238 -6 -252 C 2 -264 -10 -276 -18 -268" fill="none" stroke="#FFFDF8" stroke-width="26" stroke-linecap="round"/>
+    </g>
+  </symbol><use href="#frame-candy" width="800" height="800"/></svg>

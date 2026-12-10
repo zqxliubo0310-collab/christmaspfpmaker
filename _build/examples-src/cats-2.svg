@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="White cat with antlers"><defs><symbol id="cat" viewBox="0 0 800 800">
+    <rect width="800" height="800" fill="var(--av-bg,#E7EFE4)"/>
+    <circle cx="400" cy="380" r="252" fill="var(--av-glow,#FFF7E3)" opacity=".85"/>
+    <path d="M150 800 C 178 664 268 606 400 606 C 532 606 622 664 650 800 Z" fill="var(--av-top,#14503C)"/>
+    <path d="M232 300 L 268 118 L 392 236 Z" fill="var(--av-fur,#C98A5E)"/>
+    <path d="M568 300 L 532 118 L 408 236 Z" fill="var(--av-fur,#C98A5E)"/>
+    <path d="M262 268 L 282 176 L 350 244 Z" fill="var(--av-fur2,#B07048)"/>
+    <path d="M538 268 L 518 176 L 450 244 Z" fill="var(--av-fur2,#B07048)"/>
+    <ellipse cx="400" cy="410" rx="202" ry="184" fill="var(--av-fur,#C98A5E)"/>
+    <path d="M300 468 q 100 36 200 0 q -100 60 -200 0" fill="var(--av-fur2,#B07048)" opacity=".45"/>
+    <ellipse cx="330" cy="392" rx="22" ry="26" fill="#241C19"/>
+    <ellipse cx="470" cy="392" rx="22" ry="26" fill="#241C19"/>
+    <circle cx="323" cy="383" r="7" fill="#FFFFFF"/>
+    <circle cx="463" cy="383" r="7" fill="#FFFFFF"/>
+    <path d="M390 444 q 10 -10 20 0 q -10 14 -20 0 Z" fill="#8E4A3C"/>
+    <path d="M400 452 q -22 26 -46 12 M400 452 q 22 26 46 12" fill="none" stroke="#8E4A3C" stroke-width="5" stroke-linecap="round"/>
+    <g stroke="#FFFDF8" stroke-width="4" stroke-linecap="round" opacity=".9">
+      <path d="M196 400 h-84 M198 428 h-80 M202 456 h-76"/>
+      <path d="M604 400 h84 M602 428 h80 M598 456 h76"/>
+    </g>
+    <ellipse cx="286" cy="462" rx="24" ry="13" fill="#D98B78" opacity=".35"/>
+    <ellipse cx="514" cy="462" rx="24" ry="13" fill="#D98B78" opacity=".35"/>
+    <circle cx="400" cy="640" r="12" fill="#D9A441"/>
+  </symbol><symbol id="antlers" viewBox="0 0 400 300">
+    <g fill="none" stroke="#7A4A22" stroke-width="22" stroke-linecap="round">
+      <path d="M132 196 C 120 150 104 108 76 54"/><path d="M108 122 C 88 112 64 110 40 92"/>
+      <path d="M92 86 C 100 62 112 46 126 22"/><path d="M84 72 C 70 60 56 52 40 52"/>
+      <path d="M268 196 C 280 150 296 108 324 54"/><path d="M292 122 C 312 112 336 110 360 92"/>
+      <path d="M308 86 C 300 62 288 46 274 22"/><path d="M316 72 C 330 60 344 52 360 52"/>
+    </g>
+    <path d="M112 206 Q 200 168 288 206" fill="none" stroke="#4E2C12" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="132" cy="196" r="16" fill="#4E2C12"/><circle cx="268" cy="196" r="16" fill="#4E2C12"/>
+  </symbol></defs><g style="--av-bg:#F3E9F5;--av-glow:#FFFFFF;--av-skin:#E4B49A;--av-hair:#5B3A66;--av-top:#3E2C52;--av-fur:#F0E2D2;--av-fur2:#D6C4AE"><use href="#cat" width="800" height="800"/></g><g transform="translate(200 20)"><g transform="rotate(-6 200 150)"><use href="#antlers" width="400" height="300"/></g></g></svg>

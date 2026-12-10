@@ -1,0 +1,58 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>maker check</title>
+<style>body{margin:0;font:12px/1.5 ui-monospace,Consolas,monospace}#r{white-space:pre-wrap;padding:16px}</style>
+</head><body>
+<pre id="r">running…</pre>
+<iframe id="f" src="/?style=discord" style="position:fixed;left:-10000px;top:0;width:1280px;height:1000px;border:0"></iframe>
+<script>
+(function () {
+  var out = [], log = function (s) { out.push(String(s)); };
+  var f = document.getElementById("f");
+  var wait = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+  f.addEventListener("load", async function () {
+    await wait(900);
+    var res = document.getElementById("r");
+    try {
+      var d = f.contentDocument, w = f.contentWindow;
+      log("options: " + d.querySelectorAll("#opts .opt").length);
+      log("preset frame (style=discord): " + d.querySelector("#canvas .frame-layer").children.length);
+      log("sticker: " + d.querySelector(".sticker-use").getAttribute("href"));
+      log("circle preview: " + (d.querySelector("#circlePreview svg") ? "yes" : "no"));
+      log("pair canvas present: " + (d.querySelector("#canvas2") ? "yes" : "no"));
+
+      var pair = d.querySelector("#pairMode");
+      pair.checked = true;
+      pair.dispatchEvent(new w.Event("change", { bubbles: true }));
+      await wait(100);
+      log("maker pair class: " + d.querySelector("#makerCard").classList.contains("pair"));
+      log("photo tabs visible: " + d.querySelector("#photoTabs").classList.contains("on"));
+      log("mirrored hats: " + (d.querySelector("#canvas2 .sticker-layer").getAttribute("transform") || ""));
+
+      var name = d.querySelector("#name");
+      name.value = "Ho Ho Ho";
+      name.dispatchEvent(new w.Event("input", { bubbles: true }));
+      d.querySelector("#useName").checked = true;
+      d.querySelector("#useName").dispatchEvent(new w.Event("change", { bubbles: true }));
+      await wait(80);
+      log("ribbon: " + d.querySelector("#canvas .ribbon-text").textContent);
+
+      d.querySelector('[data-tab="frames"]').click();
+      await wait(60);
+      log("frame options: " + d.querySelectorAll("#opts .opt").length);
+      d.querySelector('#opts .opt[data-id="frame-wreath"]').click();
+      await wait(80);
+      log("wreath applied: " + d.querySelector("#canvas .frame-layer").children.length);
+
+      var st = d.querySelector("#canvas .sticker-layer");
+      var r = st.getBoundingClientRect();
+      st.dispatchEvent(new w.PointerEvent("pointerdown", { bubbles: true, clientX: r.left + 30, clientY: r.top + 30 }));
+      d.dispatchEvent(new w.PointerEvent("pointermove", { bubbles: true, clientX: r.left + 90, clientY: r.top + 80 }));
+      d.dispatchEvent(new w.PointerEvent("pointerup", { bubbles: true }));
+      log("drag transform: " + st.getAttribute("transform"));
+      log("RESULT: PASS");
+    } catch (e) { log("RESULT: FAIL — " + (e && e.stack || e)); }
+    res.textContent = out.join("\n");
+  });
+})();
+</script>
+</body></html>

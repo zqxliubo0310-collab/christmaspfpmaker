@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Christmas photo generator: an honest guide</title>
+<meta name="description" content="This site adds stickers; an AI portrait repaints you. An honest guide to getting a generated Christmas photo elsewhere, with three prompts and a comparison.">
+<link rel="canonical" href="https://christmaspfpmaker.vercel.app/ai-christmas-photo-generator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#FBF6EC">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="christmaspfpmaker">
+<meta property="og:title" content="AI Christmas photo generator: an honest guide">
+<meta property="og:description" content="This site adds stickers; an AI portrait repaints you. An honest guide to getting a generated Christmas photo elsewhere, with three prompts and a comparison.">
+<meta property="og:url" content="https://christmaspfpmaker.vercel.app/ai-christmas-photo-generator/">
+<meta property="og:image" content="https://christmaspfpmaker.vercel.app/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://christmaspfpmaker.vercel.app/assets/img/og.png">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AI Christmas photo generator: an honest guide","description":"This site adds stickers; an AI portrait repaints you. An honest guide to getting a generated Christmas photo elsewhere, with three prompts and a comparison.","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@type":"Organization","name":"christmaspfpmaker"},"publisher":{"@type":"Organization","name":"christmaspfpmaker"},"mainEntityOfPage":"https://christmaspfpmaker.vercel.app/ai-christmas-photo-generator/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does this site generate AI Christmas photos?","acceptedAnswer":{"@type":"Answer","text":"No. This page is a guide, not a generator. The maker on the home page is a browser tool that draws a hat, frame or name over your own photo; it does not send the picture to a model and it does not invent a new one. Everything on christmaspfpmaker is free, and no AI generation runs here."}},{"@type":"Question","name":"Is the sticker maker really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The hats, frames, name banner and 1024px download cost nothing, need no account and add no watermark. The photo is read and drawn in your browser, so it never leaves your device — which is also why there is no server-side AI step to pay for."}},{"@type":"Question","name":"Why does my AI portrait stop looking like me?","acceptedAnswer":{"@type":"Answer","text":"Because the model repaints the photo rather than decorating it. A vague prompt gives it room to invent a nose, a jawline or a hairstyle, and a small or shadowed source photo gives it little to work with. Use a clear, evenly lit photo, ask it to keep the face unchanged, and generate several versions before judging. Some tools also have a face or identity reference option; use it if it is offered."}},{"@type":"Question","name":"Can I post or sell an AI-generated Christmas portrait?","acceptedAnswer":{"@type":"Answer","text":"That depends on the tool's terms and on the platform you post to, and those terms change. Check the licence of the specific tool before you use a result commercially. The files from this site's sticker maker are separate: they are free for personal and commercial use, with no attribution needed."}}]}</script>
+</head>
+<body>
+<header class="head">
+  <div class="wrap nav">
+    <a class="brand" href="/">christmas<span>pfp</span><i></i></a>
+    <ul><li><a href="/christmas-pfp/">Ideas</a></li><li><a href="/matching-christmas-pfp/">Matching</a></li><li><a href="/santa-hat-png/">Free PNGs</a></li><li><a href="/ai-christmas-photo-generator/" class="on">AI photos</a></li><li><a href="/faq/">FAQ</a></li></ul>
+    <a class="pill" href="/#maker" style="text-decoration:none">Open maker</a>
+  </div>
+</header>
+
+<main>
+<svg id="symbols" xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+
+  <!-- demo portrait -->
+  <symbol id="avatar" viewBox="0 0 800 800">
+    <rect width="800" height="800" fill="var(--av-bg,#E7EFE4)"/>
+    <circle cx="400" cy="360" r="250" fill="var(--av-glow,#FFF7E3)" opacity=".85"/>
+    <path d="M140 800 C 165 660 265 600 400 600 C 535 600 635 660 660 800 Z" fill="var(--av-top,#14503C)"/>
+    <path d="M360 520 h80 v120 h-80 Z" fill="var(--av-skin,#E8B892)"/>
+    <path d="M360 600 C 375 620 425 620 440 600 L 440 640 h-80 Z" fill="var(--av-skin2,#D9A47C)"/>
+    <ellipse cx="400" cy="400" rx="118" ry="136" fill="var(--av-skin,#E8B892)"/>
+    <path d="M282 380 C 282 300 320 250 400 250 C 480 250 518 300 518 380 C 518 330 490 300 400 300 C 310 300 282 330 282 380 Z" fill="var(--av-hair,#2C2320)"/>
+    <path d="M282 380 C 282 440 292 480 300 500 C 278 470 268 420 270 380 Z" fill="var(--av-hair,#2C2320)"/>
+    <path d="M518 380 C 518 440 508 480 500 500 C 522 470 532 420 530 380 Z" fill="var(--av-hair,#2C2320)"/>
+    <ellipse cx="356" cy="410" rx="9" ry="11" fill="#241C19"/>
+    <ellipse cx="444" cy="410" rx="9" ry="11" fill="#241C19"/>
+    <path d="M336 386 q 20 -10 40 -4" stroke="#3A2B24" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M424 382 q 20 -6 40 4" stroke="#3A2B24" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M384 448 q 16 14 32 0" stroke="#8E4A3C" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="330" cy="444" rx="16" ry="9" fill="#D98B78" opacity=".35"/>
+    <ellipse cx="470" cy="444" rx="16" ry="9" fill="#D98B78" opacity=".35"/>
+    <circle cx="286" cy="452" r="7" fill="var(--gold)"/>
+    <circle cx="514" cy="452" r="7" fill="var(--gold)"/>
+  </symbol>
+
+  <!-- hats & extras (400x300 space, anchored top-centre) -->
+  <symbol id="hat-santa" viewBox="0 0 400 300">
+    <path d="M58 240 C 88 128 176 44 296 58 C 344 63 364 106 356 150 C 336 122 306 110 284 118 C 302 156 320 198 330 240 Z" fill="#C0272D"/>
+    <path d="M58 240 C 86 148 154 84 232 64 C 176 108 140 166 124 240 Z" fill="#8F0B20" opacity=".55"/>
+    <rect x="30" y="216" width="330" height="70" rx="35" fill="#FFFDF8"/>
+    <path d="M44 244 q 30 -12 60 0 t 60 0 t 60 0 t 60 0 t 60 0" fill="none" stroke="#E7E1D6" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="358" cy="152" r="38" fill="#FFFDF8"/>
+    <circle cx="348" cy="142" r="13" fill="#FFFFFF"/>
+    <path d="M334 176 a 38 38 0 0 0 56 -8" fill="none" stroke="#E7E1D6" stroke-width="6" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="hat-elf" viewBox="0 0 400 300">
+    <path d="M58 252 C 92 156 148 62 236 34 C 272 22 310 38 336 76 C 304 66 278 74 264 96 C 288 148 320 206 334 252 Z" fill="#1F7A3A"/>
+    <path d="M58 252 C 88 164 138 88 204 48 C 168 106 142 178 130 252 Z" fill="#145A2A" opacity=".6"/>
+    <rect x="36" y="230" width="322" height="54" rx="14" fill="#C0272D"/>
+    <g fill="#FFFDF8">
+      <rect x="66" y="230" width="26" height="54"/><rect x="132" y="230" width="26" height="54"/>
+      <rect x="198" y="230" width="26" height="54"/><rect x="264" y="230" width="26" height="54"/>
+    </g>
+    <circle cx="340" cy="80" r="26" fill="var(--gold)"/>
+    <circle cx="332" cy="72" r="8" fill="#F8D77C"/>
+  </symbol>
+
+  <symbol id="antlers" viewBox="0 0 400 300">
+    <g fill="none" stroke="#7A4A22" stroke-width="22" stroke-linecap="round">
+      <path d="M132 196 C 120 150 104 108 76 54"/><path d="M108 122 C 88 112 64 110 40 92"/>
+      <path d="M92 86 C 100 62 112 46 126 22"/><path d="M84 72 C 70 60 56 52 40 52"/>
+      <path d="M268 196 C 280 150 296 108 324 54"/><path d="M292 122 C 312 112 336 110 360 92"/>
+      <path d="M308 86 C 300 62 288 46 274 22"/><path d="M316 72 C 330 60 344 52 360 52"/>
+    </g>
+    <path d="M112 206 Q 200 168 288 206" fill="none" stroke="#4E2C12" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="132" cy="196" r="16" fill="#4E2C12"/><circle cx="268" cy="196" r="16" fill="#4E2C12"/>
+  </symbol>
+
+  <symbol id="beard" viewBox="0 0 400 300">
+    <path d="M96 150 C 96 236 168 292 200 292 C 232 292 304 236 304 150 C 304 196 262 224 200 224 C 138 224 96 196 96 150 Z" fill="#FFFDF8" stroke="#E4DCCB" stroke-width="3"/>
+    <path d="M150 196 q 50 34 100 0 q -52 22 -100 0" fill="#EDE6D6"/>
+    <ellipse cx="200" cy="160" rx="26" ry="16" fill="#FFFDF8" stroke="#E4DCCB" stroke-width="3"/>
+  </symbol>
+
+  <symbol id="frame-wreath" viewBox="0 0 800 800">
+    <circle cx="400" cy="400" r="356" fill="none" stroke="#1F6B35" stroke-width="54"/>
+    <circle cx="400" cy="400" r="356" fill="none" stroke="#28843F" stroke-width="54" stroke-dasharray="14 26"/>
+    <g fill="#C0272D">
+      <circle cx="400" cy="44" r="12"/><circle cx="160" cy="150" r="11"/><circle cx="640" cy="150" r="11"/>
+      <circle cx="80" cy="400" r="12"/><circle cx="720" cy="400" r="12"/><circle cx="160" cy="650" r="11"/><circle cx="640" cy="650" r="11"/>
+    </g>
+    <g transform="translate(400 744)">
+      <path d="M0 0 C -70 -44 -110 -10 -86 24 C -60 58 -16 30 0 0 Z" fill="#C0272D"/>
+      <path d="M0 0 C 70 -44 110 -10 86 24 C 60 58 16 30 0 0 Z" fill="#C0272D"/>
+      <circle r="16" fill="#8F0B20"/>
+    </g>
+  </symbol>
+
+  <symbol id="frame-lights" viewBox="0 0 800 800">
+    <path d="M40 60 Q 400 120 760 60 M40 740 Q 400 680 760 740" fill="none" stroke="#2E3B2A" stroke-width="6"/>
+    <path d="M60 40 Q 60 400 60 760 M740 40 Q 740 400 740 760" fill="none" stroke="#2E3B2A" stroke-width="6"/>
+    <g>
+      <g transform="translate(120 78)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#FF4D5E"/></g>
+      <g transform="translate(250 92)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#FFD23F"/></g>
+      <g transform="translate(380 98)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#3DDC84"/></g>
+      <g transform="translate(510 92)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#4DA3FF"/></g>
+      <g transform="translate(640 78)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#FF8C42"/></g>
+      <g transform="translate(120 700)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#FFD23F"/></g>
+      <g transform="translate(250 688)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#3DDC84"/></g>
+      <g transform="translate(380 682)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#FF4D5E"/></g>
+      <g transform="translate(510 688)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#FFD23F"/></g>
+      <g transform="translate(640 700)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#4DA3FF"/></g>
+    </g>
+    <g fill="#FFD23F"><circle cx="60" cy="170" r="8"/><circle cx="60" cy="310" r="8" fill="#FF4D5E"/><circle cx="60" cy="450" r="8" fill="#3DDC84"/><circle cx="60" cy="590" r="8" fill="#4DA3FF"/><circle cx="740" cy="170" r="8" fill="#3DDC84"/><circle cx="740" cy="310" r="8" fill="#FF8C42"/><circle cx="740" cy="450" r="8" fill="#FF4D5E"/><circle cx="740" cy="590" r="8" fill="#FFD23F"/></g>
+  </symbol>
+
+  <symbol id="frame-candy" viewBox="0 0 800 800">
+    <g transform="translate(86 774) rotate(-8)">
+      <rect x="-13" y="-260" width="26" height="260" rx="13" fill="#FFFDF8"/>
+      <g fill="#C0272D"><rect x="-13" y="-250" width="26" height="26"/><rect x="-13" y="-198" width="26" height="26"/><rect x="-13" y="-146" width="26" height="26"/><rect x="-13" y="-94" width="26" height="26"/><rect x="-13" y="-42" width="26" height="26"/></g>
+      <path d="M-13 -260 C -13 -300 30 -306 34 -266 C 36 -244 16 -238 6 -252 C -2 -264 10 -276 18 -268" fill="none" stroke="#FFFDF8" stroke-width="26" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(714 774) rotate(8)">
+      <rect x="-13" y="-260" width="26" height="260" rx="13" fill="#FFFDF8"/>
+      <g fill="#C0272D"><rect x="-13" y="-250" width="26" height="26"/><rect x="-13" y="-198" width="26" height="26"/><rect x="-13" y="-146" width="26" height="26"/><rect x="-13" y="-94" width="26" height="26"/><rect x="-13" y="-42" width="26" height="26"/></g>
+      <path d="M13 -260 C 13 -300 -30 -306 -34 -266 C -36 -244 -16 -238 -6 -252 C 2 -264 -10 -276 -18 -268" fill="none" stroke="#FFFDF8" stroke-width="26" stroke-linecap="round"/>
+    </g>
+  </symbol>
+
+  <symbol id="snow" viewBox="0 0 400 300">
+    <g fill="#FFFFFF" opacity=".92">
+      <circle cx="40" cy="60" r="6"/><circle cx="110" cy="28" r="4"/><circle cx="190" cy="70" r="5"/>
+      <circle cx="270" cy="34" r="6"/><circle cx="340" cy="66" r="4"/><circle cx="60" cy="150" r="4"/>
+      <circle cx="330" cy="150" r="5"/><circle cx="150" cy="220" r="5"/><circle cx="250" cy="240" r="4"/>
+      <circle cx="30" cy="250" r="5"/><circle cx="370" cy="230" r="4"/><circle cx="210" cy="130" r="3"/>
+    </g>
+    <g fill="#FFF7E3" opacity=".8">
+      <path d="M100 110 l 5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 Z"/>
+      <path d="M300 190 l 4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z"/>
+    </g>
+  </symbol>
+
+  <symbol id="sparkle" viewBox="0 0 400 300">
+    <g fill="var(--gold)">
+      <path d="M60 70 l 8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8 Z"/>
+      <path d="M330 100 l 6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6 Z"/>
+      <path d="M150 230 l 5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 Z"/>
+      <path d="M270 40 l 4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z"/>
+    </g>
+  </symbol>
+
+  <symbol id="icon-lock" viewBox="0 0 24 24"><path d="M7 10V8a5 5 0 0 1 10 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="5" y="10" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="icon-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="icon-upload" viewBox="0 0 24 24"><path d="M12 17V5m0 0 4 4m-4-4L8 9M4 19h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+
+  <symbol id="cat" viewBox="0 0 800 800">
+    <rect width="800" height="800" fill="var(--av-bg,#E7EFE4)"/>
+    <circle cx="400" cy="380" r="252" fill="var(--av-glow,#FFF7E3)" opacity=".85"/>
+    <path d="M150 800 C 178 664 268 606 400 606 C 532 606 622 664 650 800 Z" fill="var(--av-top,#14503C)"/>
+    <path d="M232 300 L 268 118 L 392 236 Z" fill="var(--av-fur,#C98A5E)"/>
+    <path d="M568 300 L 532 118 L 408 236 Z" fill="var(--av-fur,#C98A5E)"/>
+    <path d="M262 268 L 282 176 L 350 244 Z" fill="var(--av-fur2,#B07048)"/>
+    <path d="M538 268 L 518 176 L 450 244 Z" fill="var(--av-fur2,#B07048)"/>
+    <ellipse cx="400" cy="410" rx="202" ry="184" fill="var(--av-fur,#C98A5E)"/>
+    <path d="M300 468 q 100 36 200 0 q -100 60 -200 0" fill="var(--av-fur2,#B07048)" opacity=".45"/>
+    <ellipse cx="330" cy="392" rx="22" ry="26" fill="#241C19"/>
+    <ellipse cx="470" cy="392" rx="22" ry="26" fill="#241C19"/>
+    <circle cx="323" cy="383" r="7" fill="#FFFFFF"/>
+    <circle cx="463" cy="383" r="7" fill="#FFFFFF"/>
+    <path d="M390 444 q 10 -10 20 0 q -10 14 -20 0 Z" fill="#8E4A3C"/>
+    <path d="M400 452 q -22 26 -46 12 M400 452 q 22 26 46 12" fill="none" stroke="#8E4A3C" stroke-width="5" stroke-linecap="round"/>
+    <g stroke="#FFFDF8" stroke-width="4" stroke-linecap="round" opacity=".9">
+      <path d="M196 400 h-84 M198 428 h-80 M202 456 h-76"/>
+      <path d="M604 400 h84 M602 428 h80 M598 456 h76"/>
+    </g>
+    <ellipse cx="286" cy="462" rx="24" ry="13" fill="#D98B78" opacity=".35"/>
+    <ellipse cx="514" cy="462" rx="24" ry="13" fill="#D98B78" opacity=".35"/>
+    <circle cx="400" cy="640" r="12" fill="#D9A441"/>
+  </symbol>
+</defs></svg>
+
+<nav class="crumb"><div class="wrap"><a href="/">Home</a><span>/</span><b>AI photos</b></div></nav>
+<section class="page-hero">
+  <div class="wrap">
+    <p class="kicker">AI photos</p>
+    <h1>AI Christmas photos,<br>honestly</h1>
+    <p class="lede">A sticker maker adds a hat to your photo. An AI portrait repaints the whole picture. This page explains the difference and shows you how to get a generated portrait somewhere else, without pretending this site does it.</p>
+    <div class=meta><span class="tag">Guide, not a generator</span><span class="tag">Free elsewhere</span><span class="tag">Prompts included</span></div>
+  </div>
+</section>
+<div class="wrap">
+  <div style="padding:40px 0 0">
+    <div class="callout gold"><h4>No generation here</h4><p>christmaspfpmaker does not run an AI image generator, and nothing on this page is charged. The browser <a href="/#maker">sticker maker</a> is free, with no account and no watermark. This page only explains what an AI portrait is and where to try one.</p></div>
+  </div>
+
+  <section class="block" id="difference">
+    <div class="sec-head">
+      <span class="eyebrow">The difference</span>
+      <h2 class="sec">Two photos, two different promises</h2>
+      <p>One adds decorations. The other generates a new picture of you. Both give you a Christmas profile
+      photo; they are not interchangeable.</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card"><div class="tag gold">This site</div><h3>Stickers over your photo</h3>
+        <p>Your photo stays exactly as it is. A hat, a frame or a name is drawn on top, at the position you
+        choose, and the export is the same face with decorations. Nothing is guessed, redrawn or smoothed.
+        You know what you will get before you download.</p></div>
+      <div class="card"><div class="tag gold">AI portrait</div><h3>A new image of you</h3>
+        <p>A model takes your photo and paints a new one: outfit, scene, snow, lighting, sometimes a slightly
+        different hairline. The result is usually still recognisably you, but it is an interpretation, not
+        your original pixels. The more you ask for, the less of the original survives.</p></div>
+    </div>
+    <div class="prose" style="margin-top:26px">
+      <p>The honest version: an AI portrait is the better tool when you want a scene you were never in
+      &mdash; a snow-covered street, a Victorian parlour, a full elf costume. The sticker maker is the better
+      tool when you want people to recognise you immediately. Neither is a substitute for the other, and
+      neither should pretend to be.</p>
+      <p>If what you actually want is a decorated version of your own photo, skip the rest of this page and
+      use the <a href="/#maker">maker</a>. If you want a new photograph of yourself in a Christmas world,
+      the three routes below are the honest options.</p>
+    </div>
+  </section>
+
+  <section class="block" id="ways">
+    <div class="sec-head">
+      <span class="eyebrow">Three routes</span>
+      <h2 class="sec">How to get an AI Christmas portrait</h2>
+      <p>None of these run on this site, and none of them are endorsed by it. They are simply the routes that
+      work in practice.</p>
+    </div>
+    <div class="prose">
+      <h3>1. Google AI Studio with a Gemini image model</h3>
+      <p>Open <a href="https://aistudio.google.com">https://aistudio.google.com</a>, sign in, and choose a
+      Gemini image model that accepts a photo plus a text prompt. Upload a clear head-and-shoulders photo,
+      paste one of the prompts below, and generate a few versions. AI Studio is a testing surface, not a
+      consumer photo app: the model list, the free allowance and the behaviour change fairly often, so read
+      what the page tells you before you rely on it. Download the result you like and crop it square for a
+      profile picture.</p>
+      <h3>2. A consumer AI photo app</h3>
+      <p>Phone apps that offer Christmas packs are the fastest route for most people. You upload a photo, pick
+      a style and wait. The trade-offs are an account, a photo that leaves your device, and a limit that
+      usually appears after the first free try. Before uploading a photo of your face, read where it goes and
+      whether it is used for training; if the terms are vague, use the tool's delete option afterwards.</p>
+      <h3>3. A human illustrator</h3>
+      <p>Commission a portrait from an illustrator and you get the best control over likeness and style, plus
+      someone who can fix a wonky eye rather than asking you to regenerate. It costs money and takes longer,
+      and you need to ask for a square profile-picture crop in the brief. For a gift, a card or a look that
+      should not look machine-made, it is often the right answer.</p>
+    </div>
+  </section>
+
+  <section class="block" id="prompts">
+    <div class="sec-head">
+      <span class="eyebrow">Prompts</span>
+      <h2 class="sec">Three prompts you can copy</h2>
+      <p>These are written for a tool that accepts a photo plus text. Keep the sentence about keeping the
+      face unchanged &mdash; it is the part that does the most work. Swap the clothing and the setting for
+      whatever you want.</p>
+    </div>
+    <p class="eyebrow" style="margin-bottom:8px">Prompt 1 &mdash; studio portrait</p>
+    <pre style="white-space:pre-wrap;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 20px;font-size:13.5px;line-height:1.65;color:var(--ink2);overflow-x:auto">Edit the attached photo into a Christmas portrait. Keep my face, skin tone, hair and expression exactly as they are. Add a red Santa hat with a white fur trim and a dark green knit jumper. Plain warm cream studio background, soft key light from the left, gentle shadow. Square crop, head and shoulders, no text, no watermark.</pre>
+    <p class="eyebrow" style="margin-bottom:8px">Prompt 2 &mdash; snowy street</p>
+    <pre style="white-space:pre-wrap;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 20px;font-size:13.5px;line-height:1.65;color:var(--ink2);overflow-x:auto">Turn the attached photo into a Christmas card portrait. Keep my face and likeness unchanged. Dress me in a forest green coat and a wool scarf, and place me on a quiet snowy street at dusk with warm string lights and falling snow behind me. Shallow depth of field, soft natural light, no text, square composition with the head in the upper third.</pre>
+    <p class="eyebrow" style="margin-bottom:8px">Prompt 3 &mdash; illustrated portrait</p>
+    <pre style="white-space:pre-wrap;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 20px;font-size:13.5px;line-height:1.65;color:var(--ink2);overflow-x:auto">Illustrate the attached photo as a warm flat-vector Christmas portrait. Keep the face recognisable and the expression unchanged. Use pine green, cranberry red and cream, simple shapes, a Santa hat and a wreath behind the head. No text, square format, centred subject.</pre>
+    <div class="prose">
+      <p>If the tool only takes text, describe yourself in place of the attached photo: approximate age, hair,
+      glasses, build, and the clothing you want. It will not be as close a likeness, which is the honest
+      limit of a text-only prompt.</p>
+      <p>Two habits make the results better. Ask for one scene, not five, because a prompt that requests a
+      hat, a reindeer, a fireplace and a family will get confused. And generate more than one version before
+      deciding &mdash; the first output is rarely the best one.</p>
+    </div>
+  </section>
+
+  <section class="block" id="compare">
+    <div class="sec-head">
+      <span class="eyebrow">Comparison</span>
+      <h2 class="sec">Sticker maker or AI portrait</h2>
+      <p>The same profile picture job, measured on the things that decide which tool to open.</p>
+    </div>
+    <div class="table-wrap"><table><thead><tr><th></th><th>Sticker maker (this site)</th><th>AI portrait (elsewhere)</th></tr></thead><tbody><tr><td>Cost</td><td>Free</td><td>Free trial or paid credits, depending on the tool</td></tr><tr><td>Time</td><td>About a minute</td><td>A few attempts and a wait</td></tr><tr><td>Likeness</td><td>Your actual photo, unchanged</td><td>Recognisable, but redrawn</td></tr><tr><td>Control</td><td>You place the hat, frame and name</td><td>You describe it, then reroll</td></tr><tr><td>Privacy</td><td>The photo stays in your browser</td><td>The photo is uploaded to the provider</td></tr><tr><td>Best for</td><td>A fast, consistent profile picture</td><td>A new scene or a full costume</td></tr></tbody></table></div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="sec-head"><span class="eyebrow">FAQ</span>
+      <h2 class="sec">AI portrait questions</h2></div>
+    <div style="max-width:52rem"><div class="faq"><details><summary>Does this site generate AI Christmas photos?</summary><div class="a"><p>No. This page is a guide, not a generator. The maker on the home page is a browser tool that draws a hat, frame or name over your own photo; it does not send the picture to a model and it does not invent a new one. Everything on christmaspfpmaker is free, and no AI generation runs here.</p></div></details><details><summary>Is the sticker maker really free?</summary><div class="a"><p>Yes. The hats, frames, name banner and 1024px download cost nothing, need no account and add no watermark. The photo is read and drawn in your browser, so it never leaves your device &mdash; which is also why there is no server-side AI step to pay for.</p></div></details><details><summary>Why does my AI portrait stop looking like me?</summary><div class="a"><p>Because the model repaints the photo rather than decorating it. A vague prompt gives it room to invent a nose, a jawline or a hairstyle, and a small or shadowed source photo gives it little to work with. Use a clear, evenly lit photo, ask it to keep the face unchanged, and generate several versions before judging. Some tools also have a face or identity reference option; use it if it is offered.</p></div></details><details><summary>Can I post or sell an AI-generated Christmas portrait?</summary><div class="a"><p>That depends on the tool's terms and on the platform you post to, and those terms change. Check the licence of the specific tool before you use a result commercially. The files from this site's sticker maker are separate: they are free for personal and commercial use, with no attribution needed.</p></div></details></div></div>
+  </section>
+
+  <section class="block">
+    <div class="band">
+  <div><h2>Decorate the photo you already have.</h2><p>Free, no account, no AI model and no upload. Add a hat, a frame and a name, then download the 1024px PNG.</p></div>
+  <a class="btn" href="/#maker">Open the maker</a>
+</div>
+  </section>
+</div>
+
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="/" style="font-size:19px">christmas<span>pfp</span></a>
+      <p style="margin-top:8px;max-width:34ch">A free Christmas profile picture maker. No sign-up, no watermark,
+      and your photo never leaves your device.</p>
+    </div>
+    <div>
+      <a href="/christmas-pfp/">Ideas</a><a href="/matching-christmas-pfp/">Matching</a><a href="/santa-hat-png/">Free PNGs</a><a href="/faq/">FAQ</a>
+      <p style="margin-top:8px"><a href="/christmas-pfp-for-discord/">Discord</a><a href="/christmas-pfp-with-name/">With a name</a><a href="/ai-christmas-photo-generator/">AI photos</a><a href="/privacy/">Privacy</a></p>
+      <p style="margin-top:8px">&copy; 10 D christmaspfpmaker &middot; Independent, not affiliated with Google,
+      Discord, TikTok or Instagram.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/maker.js" defer></script>
+</body>
+</html>

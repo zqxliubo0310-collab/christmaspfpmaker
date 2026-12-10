@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Christmas PFP for Discord: size, crop and server looks</title>
+<meta name="description" content="Make a Discord Christmas PFP that survives the circle crop: what about 128px really shows, why one bold prop wins, and how to make a whole server match.">
+<link rel="canonical" href="https://christmaspfpmaker.vercel.app/christmas-pfp-for-discord/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#FBF6EC">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="christmaspfpmaker">
+<meta property="og:title" content="Christmas PFP for Discord: size, crop and server looks">
+<meta property="og:description" content="Make a Discord Christmas PFP that survives the circle crop: what about 128px really shows, why one bold prop wins, and how to make a whole server match.">
+<meta property="og:url" content="https://christmaspfpmaker.vercel.app/christmas-pfp-for-discord/">
+<meta property="og:image" content="https://christmaspfpmaker.vercel.app/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://christmaspfpmaker.vercel.app/assets/img/og.png">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Christmas PFP for Discord: size, crop and server looks","description":"Make a Discord Christmas PFP that survives the circle crop: what about 128px really shows, why one bold prop wins, and how to make a whole server match.","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@type":"Organization","name":"christmaspfpmaker"},"publisher":{"@type":"Organization","name":"christmaspfpmaker"},"mainEntityOfPage":"https://christmaspfpmaker.vercel.app/christmas-pfp-for-discord/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What size should a Discord PFP be?","acceptedAnswer":{"@type":"Answer","text":"Square, and at least 200×200 — that is the upload minimum. The maker exports at 1024px, so uploading its file leaves plenty of room. Discord renders the avatar at about 128px in the member list, which is the size the design actually has to work at."}},{"@type":"Question","name":"Why does my avatar look soft or blurry?","acceptedAnswer":{"@type":"Answer","text":"Usually the source was small, not square, or already compressed. A screenshot that has been through a chat app twice has lost detail before it reaches Discord. Start with a clean photo that is at least as large as the square you upload, and let the editor do the cropping rather than cropping a tiny picture first."}},{"@type":"Question","name":"Does Discord crop avatars to a circle?","acceptedAnswer":{"@type":"Answer","text":"In the places most people see them, yes: the member list, the message column, the profile card. A few surfaces show a rounded square, so the safe approach is to keep the important part inside the circle and let the corners go. The circle preview in the maker uses the same crop."}},{"@type":"Question","name":"How do we make a whole server match?","acceptedAnswer":{"@type":"Answer","text":"Agree on one look before anyone starts, then have each member upload their own photo and apply the same hat, frame and position. The member list then reads as one group instead of a pile of unrelated Christmas pictures. For two people who want to face each other, turn on matching pair mode."}},{"@type":"Question","name":"Can I use the same picture for a server icon or a bot avatar?","acceptedAnswer":{"@type":"Answer","text":"The 1024px export is a comfortable size for both. A server icon is shown small in the sidebar, so it needs an even simpler shape than an avatar: one hat, no name banner, nothing thin. A bot's avatar is set where the bot is configured; a square PNG at 1024px will not be the limiting factor there."}}]}</script>
+</head>
+<body>
+<header class="head">
+  <div class="wrap nav">
+    <a class="brand" href="/">christmas<span>pfp</span><i></i></a>
+    <ul><li><a href="/christmas-pfp/">Ideas</a></li><li><a href="/matching-christmas-pfp/">Matching</a></li><li><a href="/santa-hat-png/">Free PNGs</a></li><li><a href="/ai-christmas-photo-generator/">AI photos</a></li><li><a href="/faq/">FAQ</a></li></ul>
+    <a class="pill" href="/#maker" style="text-decoration:none">Open maker</a>
+  </div>
+</header>
+
+<main>
+<svg id="symbols" xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+
+  <!-- demo portrait -->
+  <symbol id="avatar" viewBox="0 0 800 800">
+    <rect width="800" height="800" fill="var(--av-bg,#E7EFE4)"/>
+    <circle cx="400" cy="360" r="250" fill="var(--av-glow,#FFF7E3)" opacity=".85"/>
+    <path d="M140 800 C 165 660 265 600 400 600 C 535 600 635 660 660 800 Z" fill="var(--av-top,#14503C)"/>
+    <path d="M360 520 h80 v120 h-80 Z" fill="var(--av-skin,#E8B892)"/>
+    <path d="M360 600 C 375 620 425 620 440 600 L 440 640 h-80 Z" fill="var(--av-skin2,#D9A47C)"/>
+    <ellipse cx="400" cy="400" rx="118" ry="136" fill="var(--av-skin,#E8B892)"/>
+    <path d="M282 380 C 282 300 320 250 400 250 C 480 250 518 300 518 380 C 518 330 490 300 400 300 C 310 300 282 330 282 380 Z" fill="var(--av-hair,#2C2320)"/>
+    <path d="M282 380 C 282 440 292 480 300 500 C 278 470 268 420 270 380 Z" fill="var(--av-hair,#2C2320)"/>
+    <path d="M518 380 C 518 440 508 480 500 500 C 522 470 532 420 530 380 Z" fill="var(--av-hair,#2C2320)"/>
+    <ellipse cx="356" cy="410" rx="9" ry="11" fill="#241C19"/>
+    <ellipse cx="444" cy="410" rx="9" ry="11" fill="#241C19"/>
+    <path d="M336 386 q 20 -10 40 -4" stroke="#3A2B24" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M424 382 q 20 -6 40 4" stroke="#3A2B24" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M384 448 q 16 14 32 0" stroke="#8E4A3C" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="330" cy="444" rx="16" ry="9" fill="#D98B78" opacity=".35"/>
+    <ellipse cx="470" cy="444" rx="16" ry="9" fill="#D98B78" opacity=".35"/>
+    <circle cx="286" cy="452" r="7" fill="var(--gold)"/>
+    <circle cx="514" cy="452" r="7" fill="var(--gold)"/>
+  </symbol>
+
+  <!-- hats & extras (400x300 space, anchored top-centre) -->
+  <symbol id="hat-santa" viewBox="0 0 400 300">
+    <path d="M58 240 C 88 128 176 44 296 58 C 344 63 364 106 356 150 C 336 122 306 110 284 118 C 302 156 320 198 330 240 Z" fill="#C0272D"/>
+    <path d="M58 240 C 86 148 154 84 232 64 C 176 108 140 166 124 240 Z" fill="#8F0B20" opacity=".55"/>
+    <rect x="30" y="216" width="330" height="70" rx="35" fill="#FFFDF8"/>
+    <path d="M44 244 q 30 -12 60 0 t 60 0 t 60 0 t 60 0 t 60 0" fill="none" stroke="#E7E1D6" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="358" cy="152" r="38" fill="#FFFDF8"/>
+    <circle cx="348" cy="142" r="13" fill="#FFFFFF"/>
+    <path d="M334 176 a 38 38 0 0 0 56 -8" fill="none" stroke="#E7E1D6" stroke-width="6" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="hat-elf" viewBox="0 0 400 300">
+    <path d="M58 252 C 92 156 148 62 236 34 C 272 22 310 38 336 76 C 304 66 278 74 264 96 C 288 148 320 206 334 252 Z" fill="#1F7A3A"/>
+    <path d="M58 252 C 88 164 138 88 204 48 C 168 106 142 178 130 252 Z" fill="#145A2A" opacity=".6"/>
+    <rect x="36" y="230" width="322" height="54" rx="14" fill="#C0272D"/>
+    <g fill="#FFFDF8">
+      <rect x="66" y="230" width="26" height="54"/><rect x="132" y="230" width="26" height="54"/>
+      <rect x="198" y="230" width="26" height="54"/><rect x="264" y="230" width="26" height="54"/>
+    </g>
+    <circle cx="340" cy="80" r="26" fill="var(--gold)"/>
+    <circle cx="332" cy="72" r="8" fill="#F8D77C"/>
+  </symbol>
+
+  <symbol id="antlers" viewBox="0 0 400 300">
+    <g fill="none" stroke="#7A4A22" stroke-width="22" stroke-linecap="round">
+      <path d="M132 196 C 120 150 104 108 76 54"/><path d="M108 122 C 88 112 64 110 40 92"/>
+      <path d="M92 86 C 100 62 112 46 126 22"/><path d="M84 72 C 70 60 56 52 40 52"/>
+      <path d="M268 196 C 280 150 296 108 324 54"/><path d="M292 122 C 312 112 336 110 360 92"/>
+      <path d="M308 86 C 300 62 288 46 274 22"/><path d="M316 72 C 330 60 344 52 360 52"/>
+    </g>
+    <path d="M112 206 Q 200 168 288 206" fill="none" stroke="#4E2C12" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="132" cy="196" r="16" fill="#4E2C12"/><circle cx="268" cy="196" r="16" fill="#4E2C12"/>
+  </symbol>
+
+  <symbol id="beard" viewBox="0 0 400 300">
+    <path d="M96 150 C 96 236 168 292 200 292 C 232 292 304 236 304 150 C 304 196 262 224 200 224 C 138 224 96 196 96 150 Z" fill="#FFFDF8" stroke="#E4DCCB" stroke-width="3"/>
+    <path d="M150 196 q 50 34 100 0 q -52 22 -100 0" fill="#EDE6D6"/>
+    <ellipse cx="200" cy="160" rx="26" ry="16" fill="#FFFDF8" stroke="#E4DCCB" stroke-width="3"/>
+  </symbol>
+
+  <symbol id="frame-wreath" viewBox="0 0 800 800">
+    <circle cx="400" cy="400" r="356" fill="none" stroke="#1F6B35" stroke-width="54"/>
+    <circle cx="400" cy="400" r="356" fill="none" stroke="#28843F" stroke-width="54" stroke-dasharray="14 26"/>
+    <g fill="#C0272D">
+      <circle cx="400" cy="44" r="12"/><circle cx="160" cy="150" r="11"/><circle cx="640" cy="150" r="11"/>
+      <circle cx="80" cy="400" r="12"/><circle cx="720" cy="400" r="12"/><circle cx="160" cy="650" r="11"/><circle cx="640" cy="650" r="11"/>
+    </g>
+    <g transform="translate(400 744)">
+      <path d="M0 0 C -70 -44 -110 -10 -86 24 C -60 58 -16 30 0 0 Z" fill="#C0272D"/>
+      <path d="M0 0 C 70 -44 110 -10 86 24 C 60 58 16 30 0 0 Z" fill="#C0272D"/>
+      <circle r="16" fill="#8F0B20"/>
+    </g>
+  </symbol>
+
+  <symbol id="frame-lights" viewBox="0 0 800 800">
+    <path d="M40 60 Q 400 120 760 60 M40 740 Q 400 680 760 740" fill="none" stroke="#2E3B2A" stroke-width="6"/>
+    <path d="M60 40 Q 60 400 60 760 M740 40 Q 740 400 740 760" fill="none" stroke="#2E3B2A" stroke-width="6"/>
+    <g>
+      <g transform="translate(120 78)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#FF4D5E"/></g>
+      <g transform="translate(250 92)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#FFD23F"/></g>
+      <g transform="translate(380 98)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#3DDC84"/></g>
+      <g transform="translate(510 92)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#4DA3FF"/></g>
+      <g transform="translate(640 78)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="26" rx="14" ry="22" fill="#FF8C42"/></g>
+      <g transform="translate(120 700)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#FFD23F"/></g>
+      <g transform="translate(250 688)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#3DDC84"/></g>
+      <g transform="translate(380 682)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#FF4D5E"/></g>
+      <g transform="translate(510 688)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#FFD23F"/></g>
+      <g transform="translate(640 700)"><rect x="-7" y="-6" width="14" height="12" rx="3" fill="#33402C"/><ellipse cy="-26" rx="14" ry="22" fill="#4DA3FF"/></g>
+    </g>
+    <g fill="#FFD23F"><circle cx="60" cy="170" r="8"/><circle cx="60" cy="310" r="8" fill="#FF4D5E"/><circle cx="60" cy="450" r="8" fill="#3DDC84"/><circle cx="60" cy="590" r="8" fill="#4DA3FF"/><circle cx="740" cy="170" r="8" fill="#3DDC84"/><circle cx="740" cy="310" r="8" fill="#FF8C42"/><circle cx="740" cy="450" r="8" fill="#FF4D5E"/><circle cx="740" cy="590" r="8" fill="#FFD23F"/></g>
+  </symbol>
+
+  <symbol id="frame-candy" viewBox="0 0 800 800">
+    <g transform="translate(86 774) rotate(-8)">
+      <rect x="-13" y="-260" width="26" height="260" rx="13" fill="#FFFDF8"/>
+      <g fill="#C0272D"><rect x="-13" y="-250" width="26" height="26"/><rect x="-13" y="-198" width="26" height="26"/><rect x="-13" y="-146" width="26" height="26"/><rect x="-13" y="-94" width="26" height="26"/><rect x="-13" y="-42" width="26" height="26"/></g>
+      <path d="M-13 -260 C -13 -300 30 -306 34 -266 C 36 -244 16 -238 6 -252 C -2 -264 10 -276 18 -268" fill="none" stroke="#FFFDF8" stroke-width="26" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(714 774) rotate(8)">
+      <rect x="-13" y="-260" width="26" height="260" rx="13" fill="#FFFDF8"/>
+      <g fill="#C0272D"><rect x="-13" y="-250" width="26" height="26"/><rect x="-13" y="-198" width="26" height="26"/><rect x="-13" y="-146" width="26" height="26"/><rect x="-13" y="-94" width="26" height="26"/><rect x="-13" y="-42" width="26" height="26"/></g>
+      <path d="M13 -260 C 13 -300 -30 -306 -34 -266 C -36 -244 -16 -238 -6 -252 C 2 -264 -10 -276 -18 -268" fill="none" stroke="#FFFDF8" stroke-width="26" stroke-linecap="round"/>
+    </g>
+  </symbol>
+
+  <symbol id="snow" viewBox="0 0 400 300">
+    <g fill="#FFFFFF" opacity=".92">
+      <circle cx="40" cy="60" r="6"/><circle cx="110" cy="28" r="4"/><circle cx="190" cy="70" r="5"/>
+      <circle cx="270" cy="34" r="6"/><circle cx="340" cy="66" r="4"/><circle cx="60" cy="150" r="4"/>
+      <circle cx="330" cy="150" r="5"/><circle cx="150" cy="220" r="5"/><circle cx="250" cy="240" r="4"/>
+      <circle cx="30" cy="250" r="5"/><circle cx="370" cy="230" r="4"/><circle cx="210" cy="130" r="3"/>
+    </g>
+    <g fill="#FFF7E3" opacity=".8">
+      <path d="M100 110 l 5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 Z"/>
+      <path d="M300 190 l 4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z"/>
+    </g>
+  </symbol>
+
+  <symbol id="sparkle" viewBox="0 0 400 300">
+    <g fill="var(--gold)">
+      <path d="M60 70 l 8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8 Z"/>
+      <path d="M330 100 l 6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6 Z"/>
+      <path d="M150 230 l 5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 Z"/>
+      <path d="M270 40 l 4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z"/>
+    </g>
+  </symbol>
+
+  <symbol id="icon-lock" viewBox="0 0 24 24"><path d="M7 10V8a5 5 0 0 1 10 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="5" y="10" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="icon-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="icon-upload" viewBox="0 0 24 24"><path d="M12 17V5m0 0 4 4m-4-4L8 9M4 19h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+
+  <symbol id="cat" viewBox="0 0 800 800">
+    <rect width="800" height="800" fill="var(--av-bg,#E7EFE4)"/>
+    <circle cx="400" cy="380" r="252" fill="var(--av-glow,#FFF7E3)" opacity=".85"/>
+    <path d="M150 800 C 178 664 268 606 400 606 C 532 606 622 664 650 800 Z" fill="var(--av-top,#14503C)"/>
+    <path d="M232 300 L 268 118 L 392 236 Z" fill="var(--av-fur,#C98A5E)"/>
+    <path d="M568 300 L 532 118 L 408 236 Z" fill="var(--av-fur,#C98A5E)"/>
+    <path d="M262 268 L 282 176 L 350 244 Z" fill="var(--av-fur2,#B07048)"/>
+    <path d="M538 268 L 518 176 L 450 244 Z" fill="var(--av-fur2,#B07048)"/>
+    <ellipse cx="400" cy="410" rx="202" ry="184" fill="var(--av-fur,#C98A5E)"/>
+    <path d="M300 468 q 100 36 200 0 q -100 60 -200 0" fill="var(--av-fur2,#B07048)" opacity=".45"/>
+    <ellipse cx="330" cy="392" rx="22" ry="26" fill="#241C19"/>
+    <ellipse cx="470" cy="392" rx="22" ry="26" fill="#241C19"/>
+    <circle cx="323" cy="383" r="7" fill="#FFFFFF"/>
+    <circle cx="463" cy="383" r="7" fill="#FFFFFF"/>
+    <path d="M390 444 q 10 -10 20 0 q -10 14 -20 0 Z" fill="#8E4A3C"/>
+    <path d="M400 452 q -22 26 -46 12 M400 452 q 22 26 46 12" fill="none" stroke="#8E4A3C" stroke-width="5" stroke-linecap="round"/>
+    <g stroke="#FFFDF8" stroke-width="4" stroke-linecap="round" opacity=".9">
+      <path d="M196 400 h-84 M198 428 h-80 M202 456 h-76"/>
+      <path d="M604 400 h84 M602 428 h80 M598 456 h76"/>
+    </g>
+    <ellipse cx="286" cy="462" rx="24" ry="13" fill="#D98B78" opacity=".35"/>
+    <ellipse cx="514" cy="462" rx="24" ry="13" fill="#D98B78" opacity=".35"/>
+    <circle cx="400" cy="640" r="12" fill="#D9A441"/>
+  </symbol>
+</defs></svg>
+
+<nav class="crumb"><div class="wrap"><a href="/">Home</a><span>/</span><b>Discord</b></div></nav>
+<section class="page-hero">
+  <div class="wrap">
+    <p class="kicker">Discord</p>
+    <h1>A Christmas PFP that<br>survives the circle</h1>
+    <p class="lede">Discord renders avatars at about 128px in the member list, crops them to a circle and asks for at least 200&times;200 on upload. Design for the small version and the large one takes care of itself.</p>
+    <div class=meta><span class="tag">About 128px</span><span class="tag">Circle crop</span><span class="tag">Server icons</span></div>
+  </div>
+</section>
+<div class="wrap">
+  <div style="padding:40px 0 0">
+    <div class="callout gold"><h4>The short version</h4><p>A square photo of at least 200&times;200, one bold prop, the face filling most of the frame, and a look at the circle preview before you download. That is enough to beat most Christmas avatars on a server.</p></div>
+  </div>
+
+  <section class="block" id="size">
+    <div class="sec-head">
+      <span class="eyebrow">Size and crop</span>
+      <h2 class="sec">What Discord actually does with the file</h2>
+      <p>Two numbers matter: the size Discord asks you to upload, and the size it draws on screen. They are
+      not the same, and the second one is smaller.</p>
+    </div>
+    <div class="prose">
+      <p>Discord's upload minimum for an avatar is 200&times;200, and it wants a square. It then renders that
+      avatar at about 128px in the member list and the message column, which is where nearly everyone sees it.
+      Open someone's profile and it is larger, but that is the exception, not the design target. If the hat
+      reads at roughly 128px, it will read everywhere.</p>
+      <p>The crop is a circle. The corners of your square are gone, and so is anything thin near the edge of
+      the frame: the tip of a hat that reaches the top corner, the outer loops of a wreath, a name banner that
+      runs the full width. The maker's circle preview shows this before you commit to a download, so the
+      useful habit is to switch the ring on and look at the picture as a circle rather than a square.</p>
+    </div>
+    <div class="table-wrap"><table><thead><tr><th>Where</th><th>Shown at</th><th>Crop</th><th>What to know</th></tr></thead><tbody><tr><td>Member list and messages</td><td>about 128px</td><td>circle</td><td>The version most people see</td></tr><tr><td>Profile card</td><td>larger than the list</td><td>circle</td><td>Worth checking, but not the target</td></tr><tr><td>Server icon</td><td>small in the sidebar</td><td>rounded square</td><td>Use a big shape and no small text</td></tr><tr><td>Bot avatar</td><td>like a member avatar</td><td>circle</td><td>A 1024px square covers the upload</td></tr></tbody></table></div>
+  </section>
+
+  <section class="block" id="one-prop">
+    <div class="sec-head">
+      <span class="eyebrow">Design</span>
+      <h2 class="sec">One bold prop beats detail</h2>
+      <p>At 128px, a wreath turns into a green smudge and a patterned background turns into noise. A single
+      hat with a clean outline still reads instantly.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card"><div class="tag gold">Prop</div><h3>Pick one thing</h3>
+        <p>One hat, one frame or one pair of antlers. If you use a frame as well, keep the hat as the focal
+        point and check the combination in the circle preview &mdash; if it looks busy there, it will look
+        worse in Discord.</p></div>
+      <div class="card"><div class="tag gold">Contrast</div><h3>Give the shape a clean edge</h3>
+        <p>White fur against dark hair, cranberry red against a green jumper. The prop needs to separate from
+        the photo behind it, because at avatar size there is no room for subtle shading to do the work.</p></div>
+      <div class="card"><div class="tag gold">Crop</div><h3>Fill the frame with the face</h3>
+        <p>A face that takes up most of the square looks intentional in a circle. A full-body photo shrunk to
+        fit leaves a tiny head in the middle and a hat that could belong to anyone.</p></div>
+    </div>
+    <p class="note" style="margin-top:18px;font-size:12px">More starting points: <a href="/christmas-pfp/">Christmas
+    PFP ideas</a>, sorted by style.</p>
+  </section>
+
+  <section class="block" id="server">
+    <div class="split">
+      <div>
+        <span class="eyebrow">Whole server</span>
+        <h2 class="sec">One look, everyone's own photo</h2>
+        <p style="margin-top:14px;color:var(--ink2)">A matching server does not mean one shared picture. It
+        means one set of choices applied to different faces: the same hat, the same frame, the same position
+        on the head. Each member keeps their own photo and their own identity.</p>
+        <p style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="/?style=discord#maker">Open the Discord look</a>
+          <a class="btn btn-ghost" href="/matching-christmas-pfp/">Matching pairs</a>
+        </p>
+      </div>
+      <div class="prose">
+        <p>Pick the look before the first person uploads anything. "Santa hat and candy cane frame" is a
+        decision nobody has to guess at, and it stops the server ending up with a set of unrelated Christmas
+        PFPs.</p>
+        <p>Keep the name banner off, or give everyone the same short greeting. A different name hanging off
+        every circle looks accidental; one shared "Team Santa" ribbon looks like a badge. For two people
+        who want to face each other, matching pair mode mirrors the second hat automatically.</p>
+        <p>Agree on the crop as well as the props. If half the server is a close-up head and the other half is
+        a full-body shot, the shared hat will not save the set.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="icons">
+    <div class="sec-head">
+      <span class="eyebrow">Icons and bots</span>
+      <h2 class="sec">Server icon and bot avatar at 1024px</h2>
+      <p>Both are set from one large square, and the maker's export is already 1024px. The trick is choosing
+      a version that survives being shown tiny.</p>
+    </div>
+    <div class="prose">
+      <p>For a server icon, use one hat and nothing else. The icon is shown smaller than an avatar in the
+      sidebar, so a frame around the edge or a line of text will disappear or read as specks. If the server
+      has a colour, pick the photo that carries it best.</p>
+      <p>For a bot avatar, treat it like a member avatar: a face, a hat, a circle crop. A logo with fine detail
+      will not read at the size people see a bot in a message list. The same 1024px square works for both, so
+      make one, download it, and reuse it.</p>
+    </div>
+  </section>
+
+  <section class="block" id="steps">
+    <div class="sec-head">
+      <span class="eyebrow">How to</span>
+      <h2 class="sec">Five steps to a Discord Christmas PFP</h2>
+    </div>
+    <ol class="steps">
+      <li><b>Start with a square-ish photo.</b> Head and shoulders, good light, nothing important in the
+      corners. The editor centre-crops anything else, and the circle removes the corners anyway.</li>
+      <li><b>Upload it in the maker.</b> No account and no upload step: the file is read by the browser and
+      drawn on your device. On a phone, the upload button opens the photo library.</li>
+      <li><b>Choose one prop.</b> Santa hat, elf hat or antlers. Add a frame only if the circle still looks
+      calm with it; a wreath and a hat at once is usually one thing too many for 128px.</li>
+      <li><b>Check the circle preview.</b> Turn the safe-area ring on, drag the hat until the brim sits just
+      above the eyebrows, and resize so the hat is not bigger than the head.</li>
+      <li><b>Download and upload to Discord.</b> The default export is 1024px. In Discord, open your profile,
+      edit the avatar, choose the file. Check it once in the member list &mdash; that is the real test.</li>
+    </ol>
+  </section>
+
+  <section class="block" id="tips">
+    <div class="sec-head">
+      <span class="eyebrow">Tips</span>
+      <h2 class="sec">Three things that make the difference</h2>
+    </div>
+    <div class="grid grid-3">
+      <div class="card"><div class="tag gold">Tip 1</div><h3>Design for the circle first</h3>
+        <p>The top corners are where hats die. If the tip of the hat or the pom-pom sits outside the ring, it
+        will be cut in the member list. Pull the prop inwards rather than making it bigger.</p></div>
+      <div class="card"><div class="tag gold">Tip 2</div><h3>Let the photo carry the colour</h3>
+        <p>A red hat on a dark photo stands out more than a red hat on a red jumper. If the picture is already
+        busy, skip the frame and keep the decoration small and sharp.</p></div>
+      <div class="card"><div class="tag gold">Tip 3</div><h3>Skip the long banner</h3>
+        <p>A name ribbon runs along the bottom and a circle cuts its ends. For Discord, use no banner or one
+        short word. The <a href="/christmas-pfp-with-name/">name banner page</a> explains what survives.</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="sec-head"><span class="eyebrow">FAQ</span>
+      <h2 class="sec">Discord questions, answered plainly</h2></div>
+    <div style="max-width:52rem"><div class="faq"><details><summary>What size should a Discord PFP be?</summary><div class="a"><p>Square, and at least 200&times;200 &mdash; that is the upload minimum. The maker exports at 1024px, so uploading its file leaves plenty of room. Discord renders the avatar at about 128px in the member list, which is the size the design actually has to work at.</p></div></details><details><summary>Why does my avatar look soft or blurry?</summary><div class="a"><p>Usually the source was small, not square, or already compressed. A screenshot that has been through a chat app twice has lost detail before it reaches Discord. Start with a clean photo that is at least as large as the square you upload, and let the editor do the cropping rather than cropping a tiny picture first.</p></div></details><details><summary>Does Discord crop avatars to a circle?</summary><div class="a"><p>In the places most people see them, yes: the member list, the message column, the profile card. A few surfaces show a rounded square, so the safe approach is to keep the important part inside the circle and let the corners go. The circle preview in the maker uses the same crop.</p></div></details><details><summary>How do we make a whole server match?</summary><div class="a"><p>Agree on one look before anyone starts, then have each member upload their own photo and apply the same hat, frame and position. The member list then reads as one group instead of a pile of unrelated Christmas pictures. For two people who want to face each other, turn on matching pair mode.</p></div></details><details><summary>Can I use the same picture for a server icon or a bot avatar?</summary><div class="a"><p>The 1024px export is a comfortable size for both. A server icon is shown small in the sidebar, so it needs an even simpler shape than an avatar: one hat, no name banner, nothing thin. A bot's avatar is set where the bot is configured; a square PNG at 1024px will not be the limiting factor there.</p></div></details></div></div>
+  </section>
+
+  <section class="block">
+    <div class="band">
+  <div><h2>Try it on your own photo.</h2><p>Free, no account, and the circle preview is built in. The file downloads at 1024px and is yours to use as a profile picture anywhere.</p></div>
+  <a class="btn" href="/#maker">Open the maker</a>
+</div>
+  </section>
+</div>
+
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="/" style="font-size:19px">christmas<span>pfp</span></a>
+      <p style="margin-top:8px;max-width:34ch">A free Christmas profile picture maker. No sign-up, no watermark,
+      and your photo never leaves your device.</p>
+    </div>
+    <div>
+      <a href="/christmas-pfp/">Ideas</a><a href="/matching-christmas-pfp/">Matching</a><a href="/santa-hat-png/">Free PNGs</a><a href="/faq/">FAQ</a>
+      <p style="margin-top:8px"><a href="/christmas-pfp-for-discord/">Discord</a><a href="/christmas-pfp-with-name/">With a name</a><a href="/ai-christmas-photo-generator/">AI photos</a><a href="/privacy/">Privacy</a></p>
+      <p style="margin-top:8px">&copy; 10 D christmaspfpmaker &middot; Independent, not affiliated with Google,
+      Discord, TikTok or Instagram.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/maker.js" defer></script>
+</body>
+</html>

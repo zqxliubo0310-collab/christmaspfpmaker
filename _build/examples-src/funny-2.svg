@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Santa beard"><defs><symbol id="avatar" viewBox="0 0 800 800">
+    <rect width="800" height="800" fill="var(--av-bg,#E7EFE4)"/>
+    <circle cx="400" cy="360" r="250" fill="var(--av-glow,#FFF7E3)" opacity=".85"/>
+    <path d="M140 800 C 165 660 265 600 400 600 C 535 600 635 660 660 800 Z" fill="var(--av-top,#14503C)"/>
+    <path d="M360 520 h80 v120 h-80 Z" fill="var(--av-skin,#E8B892)"/>
+    <path d="M360 600 C 375 620 425 620 440 600 L 440 640 h-80 Z" fill="var(--av-skin2,#D9A47C)"/>
+    <ellipse cx="400" cy="400" rx="118" ry="136" fill="var(--av-skin,#E8B892)"/>
+    <path d="M282 380 C 282 300 320 250 400 250 C 480 250 518 300 518 380 C 518 330 490 300 400 300 C 310 300 282 330 282 380 Z" fill="var(--av-hair,#2C2320)"/>
+    <path d="M282 380 C 282 440 292 480 300 500 C 278 470 268 420 270 380 Z" fill="var(--av-hair,#2C2320)"/>
+    <path d="M518 380 C 518 440 508 480 500 500 C 522 470 532 420 530 380 Z" fill="var(--av-hair,#2C2320)"/>
+    <ellipse cx="356" cy="410" rx="9" ry="11" fill="#241C19"/>
+    <ellipse cx="444" cy="410" rx="9" ry="11" fill="#241C19"/>
+    <path d="M336 386 q 20 -10 40 -4" stroke="#3A2B24" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M424 382 q 20 -6 40 4" stroke="#3A2B24" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M384 448 q 16 14 32 0" stroke="#8E4A3C" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="330" cy="444" rx="16" ry="9" fill="#D98B78" opacity=".35"/>
+    <ellipse cx="470" cy="444" rx="16" ry="9" fill="#D98B78" opacity=".35"/>
+    <circle cx="286" cy="452" r="7" fill="var(--gold)"/>
+    <circle cx="514" cy="452" r="7" fill="var(--gold)"/>
+  </symbol><symbol id="beard" viewBox="0 0 400 300">
+    <path d="M96 150 C 96 236 168 292 200 292 C 232 292 304 236 304 150 C 304 196 262 224 200 224 C 138 224 96 196 96 150 Z" fill="#FFFDF8" stroke="#E4DCCB" stroke-width="3"/>
+    <path d="M150 196 q 50 34 100 0 q -52 22 -100 0" fill="#EDE6D6"/>
+    <ellipse cx="200" cy="160" rx="26" ry="16" fill="#FFFDF8" stroke="#E4DCCB" stroke-width="3"/>
+  </symbol></defs><g style="--av-bg:#DCE8E4;--av-glow:#FFFFFF;--av-skin:#B97F5F;--av-hair:#14121A;--av-top:#7A1F3D;--av-fur:#6E6E78;--av-fur2:#585862"><use href="#avatar" width="800" height="800"/></g><g transform="translate(200 250)"><g transform="rotate(-6 200 150)"><use href="#beard" width="400" height="300"/></g></g></svg>
